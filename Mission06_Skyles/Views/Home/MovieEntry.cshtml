@@ -1,0 +1,48 @@
+﻿@using Mission06_Skyles.Models
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model MovieEntry
+
+<div class="text-center">
+    <h1>Add a Movie to your collection</h1>
+    
+    <form method="post">
+        <label asp-for="Category">Category:</label>
+        <input asp-for="Category" />
+        <br />
+        <label asp-for="Title">Title:</label>
+        <input asp-for="Title" />
+        <br />
+        <label asp-for="Year">Year:</label>
+        <input asp-for="Year" />
+        <br />
+        <label asp-for="Director">Director:</label>
+        <input asp-for="Director" />
+        <br />
+        <label asp-for="Rating">Rating:</label>
+        <select asp-for="Rating">
+            <option>G</option>
+            <option>PG</option>
+            <option>PG-13</option>
+            <option>R</option>
+        </select>
+        <br />
+        <label asp-for="Edited">Edited</label>
+        <select asp-for="Edited">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+        </select>
+        <br />
+        <label asp-for="LentTo">Lent to:</label>
+        <input asp-for="LentTo" />
+        <br />
+        <label asp-for="Notes">Notes:</label>
+        <input asp-for="Notes" />
+        <br />
+
+        <button type="submit">Add Movie</button>
+    </form>
+</div>
